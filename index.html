@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz - Level 2, Task 1</title>
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="p-8">
+
+   
+    <div class="mb-12">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Responsive Card Component</h2>
+        <div class="max-w-sm mx-auto bg-white rounded-xl shadow-lg overflow-hidden md:max-w-2xl">
+            <div class="md:flex">
+                <div class="md:flex-shrink-0">
+                   
+                    <img class="h-52 w-full object-cover md:w-48" src="img.jpg" alt="A simple placeholder image for the card component.">
+                </div>
+                <div class="p-8">
+                    <div class="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Web Development</div>
+                    <a href="#" class="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Building a Responsive Card</a>
+                    <p class="mt-2 text-gray-500">
+                        This is a responsive card component built with Tailwind CSS. It features an image, a title, and a descriptive paragraph. It adapts its layout on different screen sizes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div>
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Responsive Grid Layout</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="text-xl font-semibold text-gray-700">Grid Item 1</h3>
+                <p class="mt-2 text-gray-500">This item spans one column on mobile and small screens, but becomes part of a two- or three-column grid on larger screens.</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="text-xl font-semibold text-gray-700">Grid Item 2</h3>
+                <p class="mt-2 text-gray-500">This item is part of the responsive grid layout, demonstrating how columns adjust based on the viewport width.</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h3 class="text-xl font-semibold text-gray-700">Grid Item 3</h3>
+                <p class="mt-2 text-gray-500">Another example showing the flexibility of a responsive grid layout. Add more items to see the layout fill the available space.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
